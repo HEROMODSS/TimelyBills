@@ -1,5 +1,5 @@
 {
-  "enabled": false,
+  "enabled": true,
   "title": "Update Available!",
   "points": [
     "Can’t wait to see you in the new version.",
@@ -7,5 +7,6 @@
   ],
   "update_link": "https://t.me/heromodss/",
   "cancel_text": "NOT NOW",
-  "update_text": "UPDATE NOW"
+  "update_text": "UPDATE NOW",
+  "version": "1.26.040"
 }
